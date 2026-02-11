@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Interview Chatbot</title>
+  <link rel="stylesheet" href="style.css"/>
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>AI Interview Chatbot</h1>
+      <p>Practice HR & Technical interview questions with instant feedback </p>
+    </header>
+
+    <!-- No <form> wrapper -->
+    <section class="controls">
+      <label>
+        Mode:
+        <select id="mode">
+          <option value="hr">HR</option>
+          <option value="tech">Technical</option>
+        </select>
+      </label>
+      <button id="getQuestion" type="button">Get Question</button>
+    </section>
+
+    <section class="chat">
+      <div id="question" class="question">Click "Get Question" to begin.</div>
+      <textarea id="answer" placeholder="Type your answer here..." rows="8"></textarea>
+      <div class="actions">
+        <button id="submitAnswer" type="button">Submit Answer</button>
+      </div>
+      <div id="feedback" class="feedback"></div>
+    </section>
+
+    <section class="stats">
+      <h2>Your Stats</h2>
+      <div id="statsBox">Answer a few questions to see your stats.</div>
+    </section>
+
+    <footer>
+      <small>Starter kit • Flask + Vanilla JS • SQLite</small>
+    </footer>
+  </div>
+
+  <script src="script_v7.js"></script>
+</body>
+</html>

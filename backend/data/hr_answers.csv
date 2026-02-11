@@ -1,0 +1,6 @@
+answer,score
+"I am a CS undergrad; previously built a Flask API that cut response time by 30%. Currently lead a 4-person DSA club. Next, I want to deepen backend engineering at scale.",0.85
+"I like coding and want a job.",0.2
+"Previously completed two web apps; now maintaining a DB-backed service; next I aim to contribute to reliable, scalable systems.",0.75
+"I study hard and I am passionate.",0.35
+"I previously interned on a data pipeline (reduced failures 15%); currently TA for Algorithms; next I want to apply these skills in an SDE role.",0.9

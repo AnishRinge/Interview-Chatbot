@@ -1,0 +1,9 @@
+answer,label
+"A linked list is a sequence of nodes where each node stores data and a pointer to the next; supports dynamic size and O(1) insert/delete at head.",1
+"Linked list is like an array but slower.",0
+"Binary search requires a sorted array, checks mid, halves the search space until found; time complexity O(log n).",1
+"Binary search finds things fast.",0
+"Normalization reduces redundancy and anomalies by organizing tables into normal forms such as 1NF, 2NF, 3NF.",1
+"Normalization is making tables neat.",0
+"A thread is a lightweight unit of execution within a process that shares address space; processes have separate memory.",1
+"Process and thread are similar things.",0

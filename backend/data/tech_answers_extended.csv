@@ -1,0 +1,46 @@
+answer,label
+"What is a linked list? A linked list is a linear data structure of nodes where each node stores data and a pointer/reference to the next node (and previous in doubly). It supports O(1) insertion/deletion at known positions but O(n) random access. Typical uses: implementing stacks/queues, adjacency lists, and constant‑time splicing.",1
+What is a linked list? A linked list is a linear data structure of nodes where each node stores data and a pointer/reference to the next node (and previous in doubly).,1
+What is a linked list? Indexes speed up everything so you should add many of them.,0
+"Explain time and space complexity of binary search. Binary search requires a sorted array. Repeatedly check mid, shrink to half depending on comparison; time complexity O(log n), space O(1) iterative / O(log n) recursive. Handle overflow via mid = l + (r-l)//2 and duplicates via stable bounds.",1
+Explain time and space complexity of binary search. Binary search requires a sorted array.,1
+Explain time and space complexity of binary search. Threads and processes are similar; both run programs and that’s it.,0
+"What is normalization in databases? Normalization organizes tables to reduce redundancy and anomalies: 1NF (atomic columns), 2NF (no partial dependency on composite key), 3NF (no transitive dependency), BCNF (each determinant is a candidate key). It improves integrity; denormalize for read‑heavy analytics.",1
+"What is normalization in databases? Normalization organizes tables to reduce redundancy and anomalies: 1NF (atomic columns), 2NF (no partial dependency on composite key), 3NF (no transitive dependency), BCNF (each determinant is a candidate key).",1
+What is normalization in databases? It is something used in programming. I think it is faster and used everywhere. Not sure about details.,0
+What is the difference between process and thread? A process is an isolated execution unit with its own address space; a thread is a lightweight unit within a process sharing memory/handles. Threads are cheaper to create/switch; processes offer stronger isolation. Context switching cost differs and synchronization primitives are needed between threads.,1
+What is the difference between process and thread? A process is an isolated execution unit with its own address space; a thread is a lightweight unit within a process sharing memory/handles.,1
+What is the difference between process and thread? Normalization just makes tables neat. I don’t remember types.,0
+"What are the ACID properties? ACID: Atomicity (all or nothing), Consistency (db rules preserved), Isolation (concurrent txns appear serial), Durability (committed data survives crashes).",1
+"What are the ACID properties? ACID: Atomicity (all or nothing), Consistency (db rules preserved), Isolation (concurrent txns appear serial), Durability (committed data survives crashes).",1
+What are the ACID properties? REST and SOAP are both APIs. REST is modern; SOAP is old.,0
+"What is an index in a database and when not to use it? Indexes are auxiliary data structures (e.g., B+‑trees) that speed up reads by mapping keys to row locations. They slow down writes and use extra storage; avoid indexing low‑selectivity columns or columns with very frequent updates.",1
+What is an index in a database and when not to use it? Indexes are auxiliary data structures (e.,1
+What is an index in a database and when not to use it? Binary search is just searching quickly without scanning everything. Complexity is good.,0
+"Explain REST vs SOAP briefly. REST is an architectural style using HTTP verbs and resource URIs, stateless, cache‑friendly, typically JSON. SOAP is a protocol with XML envelopes, strict schemas, and built‑in standards for security/transactions; heavier and more verbose.",1
+"Explain REST vs SOAP briefly. REST is an architectural style using HTTP verbs and resource URIs, stateless, cache‑friendly, typically JSON.",1
+Explain REST vs SOAP briefly. It is something used in programming. I think it is faster and used everywhere. Not sure about details.,0
+"What happens when you type a URL in the browser? Typing a URL triggers DNS resolution, TCP (or QUIC) handshake, TLS if HTTPS, HTTP request to server, server generates response, browser parses HTML, builds DOM/CSSOM, runs JS, fetches subresources, paints and may reflow.",1
+"What happens when you type a URL in the browser? Typing a URL triggers DNS resolution, TCP (or QUIC) handshake, TLS if HTTPS, HTTP request to server, server generates response, browser parses HTML, builds DOM/CSSOM, runs JS, fetches subresources, paints and may reflow.",1
+What happens when you type a URL in the browser? It is something used in programming. I think it is faster and used everywhere. Not sure about details.,0
+"Explain HTTP methods GET vs POST. GET retrieves resources and should be idempotent and cacheable; parameters go in URL. POST submits data to change server state, not idempotent, body carries payload. Secure data should not go in URLs; use appropriate status codes.",1
+Explain HTTP methods GET vs POST. GET retrieves resources and should be idempotent and cacheable; parameters go in URL.,1
+Explain HTTP methods GET vs POST. It is something used in programming. I think it is faster and used everywhere. Not sure about details.,0
+"What is a deadlock? How to avoid it? Deadlock: a set of processes each waiting on resources held by others—conditions: mutual exclusion, hold and wait, no preemption, circular wait. Prevention via ordering locks, avoiding hold‑wait, using timeouts or deadlock detection + rollback.",1
+"What is a deadlock? How to avoid it? Deadlock: a set of processes each waiting on resources held by others—conditions: mutual exclusion, hold and wait, no preemption, circular wait.",1
+What is a deadlock? How to avoid it? GET and POST both send data; there is no big difference.,0
+"What is recursion and when to avoid it? Recursion solves a problem by defining it in terms of smaller subproblems with a base case. Useful for tree/graph DFS, divide‑and‑conquer. Avoid when depth may be large (risk stack overflow) or when iterative solution is clearer.",1
+What is recursion and when to avoid it? Recursion solves a problem by defining it in terms of smaller subproblems with a base case.,1
+What is recursion and when to avoid it? Threads and processes are similar; both run programs and that’s it.,0
+"What are the four pillars of OOP? OOP pillars: Encapsulation (bundle state/behavior), Abstraction (expose essentials), Inheritance (reuse/extend), Polymorphism (one interface, many forms—overriding/overloading).",1
+"What are the four pillars of OOP? OOP pillars: Encapsulation (bundle state/behavior), Abstraction (expose essentials), Inheritance (reuse/extend), Polymorphism (one interface, many forms—overriding/overloading).",1
+What are the four pillars of OOP? ACID is a term for strong databases. It is about accuracy mostly.,0
+"Explain JOIN types in SQL. INNER JOIN (intersection), LEFT JOIN (all left + matching right), RIGHT JOIN, FULL OUTER, CROSS JOIN (Cartesian). Use ON to specify join condition; beware duplicates and null handling.",1
+"Explain JOIN types in SQL. INNER JOIN (intersection), LEFT JOIN (all left + matching right), RIGHT JOIN, FULL OUTER, CROSS JOIN (Cartesian).",1
+Explain JOIN types in SQL. Deadlock means the system hangs; just restart the app.,0
+"What is caching? Tradeoffs? Caching stores results closer to the consumer to avoid recomputation or I/O. Tradeoffs: staleness, invalidation complexity, memory pressure, and cache stampede; policies include TTL, LRU/LFU, write‑through/back.",1
+What is caching? Tradeoffs? Caching stores results closer to the consumer to avoid recomputation or I/O.,1
+What is caching? Tradeoffs? ACID is a term for strong databases. It is about accuracy mostly.,0
+"What is CAP theorem? CAP theorem: in a partition, a distributed system must choose Consistency or Availability. CP systems prefer consistency (e.g., HBase), AP prefer availability (e.g., Dynamo). PACELC refines with latency tradeoff when no partition.",1
+"What is CAP theorem? CAP theorem: in a partition, a distributed system must choose Consistency or Availability.",1
+What is CAP theorem? Deadlock means the system hangs; just restart the app.,0
